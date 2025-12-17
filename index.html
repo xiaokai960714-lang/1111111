@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>公司官網 + AI 客服</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>公司名稱</h1>
+    <nav>
+      <a href="#services">服務</a>
+      <a href="#contact">聯絡</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="glass">
+      <h2>現代化公司官網</h2>
+      <p>專業、值得信賴的解決方案</p>
+    </section>
+
+    <section id="chat" class="glass">
+      <h3>AI 客服</h3>
+      <div id="chat-window"></div>
+      <form id="chat-form">
+        <input id="chat-input" placeholder="輸入訊息..." />
+        <button type="submit">送出</button>
+      </form>
+    </section>
+
+    <section id="contact" class="glass">
+      <h3>聯絡我們</h3>
+      <form id="contact-form">
+        <input name="name" placeholder="姓名" required />
+        <input name="email" type="email" placeholder="信箱" required />
+        <textarea name="message" placeholder="留言" required></textarea>
+        <button type="submit">送出</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
